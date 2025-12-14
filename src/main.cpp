@@ -4,7 +4,7 @@
  * A binary module that monitors and logs dynamically loaded Lua code.
  * Useful for debugging, auditing, and understanding addon behavior.
  * 
- * https://github.com/your-username/luaguard
+ * https://github.com/Speedcup/luaguard
  */
 
 #include <cstdio>
